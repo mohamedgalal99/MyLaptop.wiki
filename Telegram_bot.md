@@ -6,4 +6,4 @@ To make Telegram boot work from shell:
     - `pip3 install telegram-send`
     - `telegram-send --configure`
     - put ur token here
-    - telegram-send 'hi'
+    - `telegram-send 'hi'`
